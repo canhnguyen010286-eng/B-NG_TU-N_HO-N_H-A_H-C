@@ -1,0 +1,6 @@
+{
+  "name": "Bảng Nguyên Tố Treo Tường",
+  "description": "Dự án web bảng nguyên tố hóa học treo tường tương tác cho học sinh với 20 nguyên tố đầu tiên chuẩn SGK Kết nối tri thức với cuộc sống, mô hình nguyên tử Bohr, bảng tra cứu, thẻ ghi nhớ, kiểm tra nhanh và chế độ in poster A3/A2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
